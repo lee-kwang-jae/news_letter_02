@@ -667,6 +667,18 @@
       "issue": "82호 현장일지"
     },
     {
+      "id": "cmhc-newlywed-mind-check-signup",
+      "category": "접수일정",
+      "title": "하남시정신건강복지센터 '신혼부부 마음검진' 참여 (혼인신고 5년 이내 하남시 거주 신혼부부 · CU 3천원 쿠폰 선착순 500명 · TCI 기질·성격검사 선착순 130명 무료)",
+      "label": "신혼부부 마음검진",
+      "start": "2026-11-17",
+      "end": "2026-12-08",
+      "time": "12.8(화) 18:00 마감 · 1인 1회 · 네이버 폼(QR) 온라인 검사",
+      "place": "온라인 참여 · 문의 하남시정신건강복지센터 031-794-6508",
+      "link": "http://cmhc.co.kr/sub.php?menukey=41&mode=view&idx=114",
+      "issue": "하남시정신건강복지센터"
+    },
+    {
       "id": "digital-lib-film-history-2",
       "category": "교육",
       "title": "디지털도서관 '영화예술의 역사탐방 Ⅱ — 현대영화 편' (5회, 성인 15명)",
@@ -771,6 +783,18 @@
       "issue": "평생학습포털"
     },
     {
+      "id": "gg-youth-participation-6th-signup",
+      "category": "접수일정",
+      "title": "경기도 청년참여기구 제6기 청년위원 모집 (경기도 거주·직장·대학 19~39세)",
+      "label": "청년참여기구 모집",
+      "start": "2026-11-19",
+      "end": "2026-12-04",
+      "time": "11.19(목) ~ 12.4(금) · 잡아바어플라이 신청",
+      "place": "경기도 미래세대재단 청년소통팀 · 문의 031-247-6045",
+      "link": "https://www.hanam.go.kr/www/selectBbsNttView.do?key=170&bbsNo=30&nttNo=504312",
+      "issue": "하남시 홈페이지"
+    },
+    {
       "id": "family-festival",
       "category": "행사",
       "title": "2026 하남시가족센터 가족축제 'My Way, My Family'",
@@ -832,6 +856,17 @@
       "signup": "매월 선착순 · 전화 신청 031-790-6680"
     },
     {
+      "id": "misa-welfare-senior-meal-2027q1-signup",
+      "category": "접수일정",
+      "title": "미사강변종합사회복지관 경로식당 2027년 1분기(1~3월) 이용자 모집 (하남시 거주 만 60세 이상 기초생활수급자·차상위계층, 65세 이상 수급자 우선)",
+      "label": "경로식당 이용자 모집",
+      "start": "2026-11-23",
+      "end": "2026-11-26",
+      "time": "11.26(목) 마감 · 09:30~17:30 (12:15~13:15 점심시간 제외) · 신분증·복지카드 지참",
+      "place": "하남시미사강변종합사회복지관 · 문의 031-795-1301 (서비스제공팀)",
+      "issue": "미사강변종합사회복지관"
+    },
+    {
       "id": "youth-job-lectures",
       "category": "강의",
       "title": "하남시 청년지원센터 '11월 맞춤형 취업지원 프로그램' (11.23·24·30, 6개 강의)",
@@ -847,6 +882,53 @@
         "2026-11-24",
         "2026-11-30"
       ]
+    },
+    {
+      "id": "newyear-worry-counsel-2027-signup",
+      "category": "접수일정",
+      "title": "하남시 홍보대사 진선규×박보경 「2027 새해 고민상담소」 고민 접수 (추첨 20명 키캡 키링)",
+      "label": "새해 고민 접수",
+      "start": "2026-11-23",
+      "end": "2026-11-30",
+      "time": "~11.30(월)까지 · 네이버폼 접수 · 선정 고민은 2027.1.1 하남시 SNS 새해 영상에서 상담",
+      "link": "https://blog.naver.com/hanam_story/224488071542",
+      "issue": "하남스토리"
+    },
+    {
+      "id": "mslib-hajin-author-1212-signup",
+      "category": "접수일정",
+      "title": "미사도서관 하이진 작가와의 만남 (초등 1~3학년) 신청",
+      "label": "하이진 작가 신청",
+      "start": "2026-11-23",
+      "end": "2026-11-30",
+      "time": "11.23(월) 10:00부터 선착순 · 11.30(월)까지 · 미사도서관 홈페이지",
+      "place": "미사도서관 홈페이지 온라인 신청 (자녀 아이디로 신청)",
+      "link": "https://www.hanamlib.go.kr/mslib/selectWebEdcLctreView.do?key=689&edcLctreNo=5190",
+      "issue": "미사도서관"
+    },
+    {
+      "id": "mslib-jazz-1205-signup",
+      "category": "접수일정",
+      "title": "미사도서관 '재즈, 도서관에 스며들다' 신청 (1인 최대 5명)",
+      "label": "재즈 공연 신청",
+      "start": "2026-11-23",
+      "end": "2026-11-30",
+      "time": "11.23(월) 10:00부터 · 11.30(월)까지 · 미사도서관 홈페이지",
+      "place": "미사도서관 홈페이지 온라인 신청",
+      "link": "https://www.hanamlib.go.kr/mslib/selectWebEdcLctreView.do?key=689&edcLctreNo=5191",
+      "issue": "미사도서관"
+    },
+    {
+      "id": "mslib-kimaeran-1216-signup",
+      "category": "접수일정",
+      "title": "미사도서관 김애란 작가 강연 신청 (1인 최대 2명)",
+      "label": "김애란 강연 신청",
+      "start": "2026-11-23",
+      "end": "2026-12-08",
+      "time": "11.23(월) 10:00부터 · 12.8(화)까지 · 미사도서관 홈페이지",
+      "place": "미사도서관 홈페이지 온라인 신청",
+      "link": "https://www.hanamlib.go.kr/mslib/selectWebEdcLctreView.do?key=689&edcLctreNo=5192",
+      "issue": "미사도서관"
     },
     {
       "id": "hanam-school-sports-facility-fee-signup",
@@ -871,6 +953,18 @@
       "place": "하남시립도서관 홈페이지 온라인 신청",
       "link": "https://www.hanamlib.go.kr/selib/selectWebEdcLctreView.do?key=453&edcLctreNo=5187&pageUnit=10&pageIndex=1&searchCnd=all",
       "issue": "세미도서관"
+    },
+    {
+      "id": "museum-3dpen-hyanggyo-1128-signup",
+      "category": "접수일정",
+      "title": "하남역사박물관 〈3D 펜으로 만드는 광주향교〉 신청 (초등생 20명)",
+      "label": "3D펜 광주향교 신청",
+      "start": "2026-11-24",
+      "end": "2026-11-27",
+      "time": "11.27(금) 마감 · 선착순, 대기 접수",
+      "place": "하남역사박물관 홈페이지",
+      "link": "https://www.hnart.or.kr/museum/edctevntView.do?key=346&edctEvntNo=535&yyyymm=202611&programId=museum",
+      "issue": "하남역사박물관"
     },
     {
       "id": "misa-majuchim-gallery-oneday",
@@ -902,55 +996,27 @@
       "issue": "69호"
     },
     {
-      "id": "gseek-class-designer",
-      "category": "교육",
-      "title": "[대학연계] 가톨릭관동대 교육대학원 「수업 디자이너」 워크숍 — 매력적인 강의를 만드는 수업 디자이너로 거듭나기 (4회, 15명)",
-      "label": "수업 디자이너",
+      "id": "goods-popup-gamil",
+      "category": "행사",
+      "title": "하남이·방울이 굿즈 팝업 in 감일",
+      "label": "굿즈 팝업 감일",
       "start": "2026-11-25",
-      "end": "2026-12-02",
-      "dates": [
-        "2026-11-25",
-        "2026-11-27",
-        "2026-11-30",
-        "2026-12-02"
-      ],
-      "time": "11.25(수)·27(금)·30(월)·12.2(수) 10:00~12:30 · 무료 · 개인 노트북·구글 계정 지참",
-      "place": "하남시평생학습관 (미사강변대로 200, 미사보건센터 2층) · 평생학습 강사·교수자 희망 시민 · 031-790-6009",
-      "link": "https://hanam.gseek.kr/user/homepage/notice/view?seq=1872",
-      "issue": "평생학습포털",
-      "signup": "11.16(월) 12:00~11.24(화) 온라인 선착순 15명 · 하남시 평생학습포털",
-      "signup_end": "2026-11-24"
-    },
-    {
-      "id": "class-designer-workshop",
-      "category": "교육",
-      "title": "대학연계 특강 가톨릭관동대 교육대학원 「수업 디자이너」 워크숍 (4회, 성인·청년·직장인, 무료)",
-      "label": "수업 디자이너",
-      "start": "2026-11-25",
-      "end": "2026-12-02",
-      "dates": [
-        "2026-11-25",
-        "2026-11-27",
-        "2026-11-30",
-        "2026-12-02"
-      ],
-      "time": "10:00~12:30",
-      "place": "미사보건센터 2층 (미사강변대로 200)",
-      "link": "https://hanam.gseek.kr/user/course/offline/view?s_sbjct_sn=65532&s_sbjct_cycl_sn=1",
-      "issue": "평생학습포털",
-      "signup": "11.16(월) 12:00~11.24(화) 평생학습포털 온라인 선착순 (15명)",
-      "signup_end": "2026-11-24"
+      "end": "2026-11-25",
+      "time": "14:00~17:00",
+      "place": "감일복합커뮤니티센터 1층 · 인형키링·아크릴키링·볼펜·그립톡 · 일정·장소 변동 가능 · 문의 031-5182-1149",
+      "link": "https://blog.naver.com/hanam_story/224489608123",
+      "issue": "87호"
     },
     {
       "id": "dream-orchestra-9th",
       "category": "공연.전시",
-      "title": "2026 꿈의 오케스트라 하남 「제9회 정기연주회」 — 슈베르트부터 AI음악까지",
+      "title": "2026 꿈의 오케스트라 하남 제9회 정기연주회 〈Spectrum of Music: 슈베르트부터 AI음악까지〉",
       "label": "꿈의 오케스트라",
       "start": "2026-11-28",
       "end": "2026-11-28",
-      "time": "16:00",
-      "place": "하남문화예술회관 대극장 · 전석 무료(선착순)",
-      "link": "https://www.hnart.or.kr/artcenter/showView.do?key=183&programId=artcenter&shNo=3492&cal=1",
+      "time": "11.28(토) 16:00 (70분) · 무료 관람 · 전 연령",
+      "place": "하남문화예술회관 대극장(검단홀) · 문의 031-790-7933, 7935",
+      "link": "https://www.hnart.or.kr/artcenter/showView.do?key=182&programId=artcenter&shNo=3492&searchCnd=all&searchKrwd=&pageIndex=1",
       "issue": "하남시 홈페이지"
     },
     {
@@ -979,22 +1045,18 @@
       "signup": "11.23(월)까지 구글폼 신청 (19~39세 청년 30명, 선정자 개별 연락·소정의 출연료)"
     },
     {
-      "id": "ai-ethics-youth",
+      "id": "museum-3dpen-hyanggyo-1128",
       "category": "교육",
-      "title": "청소년수련활동인증제 '인공지능 시대의 청소년을 위한 AI 윤리' (중1~3, 총 2회)",
-      "label": "청소년 AI 윤리",
+      "title": "하남역사박물관 '하남 광주향교' 특별전 연계 체험 〈3D 펜으로 만드는 광주향교〉 (오전, 초등생 20명)",
+      "label": "3D펜 광주향교",
       "start": "2026-11-28",
-      "end": "2026-12-05",
-      "dates": [
-        "2026-11-28",
-        "2026-12-05"
-      ],
-      "time": "토 10:00~12:00",
-      "place": "하남시청소년수련관 1층 메이커스페이스·2층 e스포츠실 · 하남 거주·재학 중학생 선착순 10명 · 문의 031-760-5822",
-      "link": "https://www.hnyouth.kr/sub/community/notice?category=4&postNo=247",
-      "issue": "하남시청소년수련관",
-      "signup": "11.18~11.25 구글폼 선착순 10명",
-      "signup_end": "2026-11-25"
+      "end": "2026-11-28",
+      "time": "11.28(토) 10:00~12:00 · 수강료 1만원 · 강사 이웅철 작가",
+      "place": "하남역사박물관 교육실 · 문의 031-790-7981",
+      "link": "https://www.hnart.or.kr/museum/edctevntView.do?key=346&edctEvntNo=535&yyyymm=202611&programId=museum",
+      "issue": "하남역사박물관",
+      "signup": "11.24~11.27 · 하남역사박물관 홈페이지 신청 (선착순 20명, 대기 접수)",
+      "signup_end": "2026-11-27"
     },
     {
       "id": "walkon-challenge-1130",
@@ -1033,10 +1095,10 @@
       "label": "손열음 송년음악회",
       "start": "2026-12-01",
       "end": "2026-12-01",
-      "time": "20:30",
+      "time": "20:00",
       "place": "하남문화예술회관 대극장",
-      "link": "https://blog.naver.com/hanam_story/224457716510",
-      "issue": "69호"
+      "link": "https://blog.naver.com/hanam_story/224488691005",
+      "issue": "87호"
     },
     {
       "id": "smart-gym-2027-signup",
@@ -1063,26 +1125,6 @@
       "issue": "83호 공공기관 소식지"
     },
     {
-      "id": "lifelong-crochet-winter",
-      "category": "교육",
-      "title": "[별자리학습] 한코 한코 피어나는 온기, 올겨울 나의 애착 소품 — 코바늘 모자·목도리 (중급, 4회)",
-      "label": "코바늘 겨울 소품(중급)",
-      "start": "2026-12-01",
-      "end": "2026-12-10",
-      "dates": [
-        "2026-12-01",
-        "2026-12-03",
-        "2026-12-08",
-        "2026-12-10"
-      ],
-      "time": "화·목 19:00~21:00 · 수강료 무료, 재료비 30,000원",
-      "place": "혜림교회 (망월동 미사강변북로 10) · 성인 6명 · 문의 하남시평생학습관 031-790-6043",
-      "link": "https://hanam.gseek.kr/user/course/offline/view?s_sbjct_cycl_sn=1&s_sbjct_sn=65579",
-      "issue": "평생학습포털",
-      "signup": "11.19(목) 09:00 ~ 11.25(수) 18:00 · 하남시 평생학습포털 온라인 선착순 6명 (하남시 거주자, 1인 1강좌)",
-      "signup_end": "2026-11-25"
-    },
-    {
       "id": "misa-welfare-program-edu",
       "category": "교육",
       "title": "미사강변종합사회복지관 교육문화프로그램 교육기간",
@@ -1095,6 +1137,17 @@
       "issue": "",
       "signup": "신청기간 2026년 11월16일~11월27일",
       "signup_end": "2026-11-27"
+    },
+    {
+      "id": "misa-library-free-books-1203",
+      "category": "행사",
+      "title": "미사도서관 잡지·신문·미등록 기증도서 무료 배부",
+      "label": "미사도서관 도서 무료배부",
+      "start": "2026-12-03",
+      "end": "2026-12-03",
+      "time": "14:00",
+      "place": "미사도서관 1층 로비",
+      "issue": "88호"
     },
     {
       "id": "hnart-xmas-acappella",
@@ -1120,6 +1173,30 @@
       "signup": "11.23(월) 11:00부터 하남문화재단 홈페이지 온라인 선착순 (프로그램 시작 4일 전까지 신청자가 정원 50% 미만이면 폐강될 수 있음)"
     },
     {
+      "id": "mslib-jazz-1205",
+      "category": "공연.전시",
+      "title": "미사도서관 '재즈, 도서관에 스며들다' (온음, 5세 이상 140명)",
+      "label": "재즈 공연 미사도서관",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "time": "12.5(토) 14:00~15:00",
+      "place": "미사도서관 4층 미사홀",
+      "link": "https://www.hanamlib.go.kr/mslib/selectWebEdcLctreView.do?key=689&edcLctreNo=5191",
+      "issue": "미사도서관"
+    },
+    {
+      "id": "hnart-lifeculture-festival-1205",
+      "category": "행사",
+      "title": "2026 하남시 생활문화축제 '다 함께 하남' (공연·팝업 전시·무료 체험)",
+      "label": "생활문화축제",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "time": "12.5(토) 13:30~16:30 · 체험 프로그램 무료, 당일 현장 선착순",
+      "place": "생활문화센터 감일 (감일복합커뮤니티센터 1층)",
+      "link": "https://www.hnart.or.kr/space/selectBbsNttView.do?key=422&bbsNo=68&nttNo=7186",
+      "issue": "89호"
+    },
+    {
       "id": "parent-edu-1207",
       "category": "교육",
       "title": "상설부모교육(기본) — 청소년 자녀 마음 이해·가족 소통법",
@@ -1131,24 +1208,6 @@
       "link": "https://www.hanam.go.kr/youth/news/eduDetail/8",
       "issue": "75호",
       "signup": "매월 선착순 · 전화 신청 031-790-6680"
-    },
-    {
-      "id": "lifelong-quilt-xmas-gamil",
-      "category": "교육",
-      "title": "[별자리학습] 따뜻한 겨울, 퀼트로 꾸미는 크리스마스 (월요일/감일, 2회 — 트리·오너먼트 만들기)",
-      "label": "퀼트 크리스마스(감일)",
-      "start": "2026-12-07",
-      "end": "2026-12-14",
-      "dates": [
-        "2026-12-07",
-        "2026-12-14"
-      ],
-      "time": "12.7·12.14(월) 10:30~12:30 · 수강료 무료, 재료비 12,000원",
-      "place": "감일하남교회 세움홀 (감이동 감일백제로 161 월드퍼스티 3층) · 성인 8명 · 문의 하남시평생학습관 031-790-6043",
-      "link": "https://hanam.gseek.kr/user/course/offline/view?s_sbjct_cycl_sn=1&s_sbjct_sn=65581",
-      "issue": "평생학습포털",
-      "signup": "11.19(목) 09:00 ~ 11.25(수) 18:00 · 하남시 평생학습포털 온라인 선착순 8명 (하남시 거주자, 1인 1강좌)",
-      "signup_end": "2026-11-25"
     },
     {
       "id": "hnart-xmas-terrarium",
@@ -1167,6 +1226,18 @@
       "link": "https://www.hnart.or.kr/space/selectBbsNttView.do?key=422&bbsNo=68&nttNo=7181",
       "issue": "하남문화재단",
       "signup": "11.23(월) 11:00부터 하남문화재단 홈페이지 온라인 선착순 (프로그램 시작 4일 전까지 신청자가 정원 50% 미만이면 폐강될 수 있음)"
+    },
+    {
+      "id": "goods-popup-wirye",
+      "category": "행사",
+      "title": "하남이·방울이 굿즈 팝업 (위례, 예정)",
+      "label": "굿즈 팝업 위례",
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "time": "14:00~17:00 (예정)",
+      "place": "위례복합체육센터 · 인형키링·아크릴키링·볼펜·그립톡 · 일정·장소 변동 가능 · 문의 031-5182-1149",
+      "link": "https://blog.naver.com/hanam_story/224489608123",
+      "issue": "87호"
     },
     {
       "id": "wilib-shorts-parent-talk",
@@ -1199,14 +1270,26 @@
       "issue": "하남시 홈페이지"
     },
     {
+      "id": "goods-popup-cityhall",
+      "category": "행사",
+      "title": "하남이·방울이 굿즈 팝업 (하남시청)",
+      "label": "굿즈 팝업 시청",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "time": "14:00~17:00",
+      "place": "하남시청 민원실 · 인형키링·아크릴키링·볼펜·그립톡 · 일정·장소 변동 가능 · 문의 031-5182-1149",
+      "link": "https://blog.naver.com/hanam_story/224489608123",
+      "issue": "87호"
+    },
+    {
       "id": "chemi-concert-kwill-1212",
       "category": "공연.전시",
       "title": "시즌11 〈케미콘서트〉 케이윌X나윤권",
       "label": "케미콘서트",
       "start": "2026-12-12",
       "end": "2026-12-12",
-      "time": "17:00 (85분)",
-      "place": "하남문화예술회관 대극장(검단홀) · 초등학생 이상",
+      "time": "12.12(토) 17:00 (85분) · R석 88,000원·S석 77,000원·A석 55,000원 · 11.29까지 조기예매 10% 할인",
+      "place": "하남문화예술회관 대극장(검단홀) · 초등학생 이상 · 예매 NOL 티켓 · 문의 031-790-7979",
       "link": "https://www.hnart.or.kr/artcenter/showView.do?key=183&programId=artcenter&shNo=3490",
       "issue": "하남문화재단"
     },
@@ -1237,6 +1320,18 @@
       "issue": "세미도서관",
       "signup": "11.23(월) 10:00 ~ 12.11(목) 16:00 · 하남시립도서관 홈페이지 온라인 선착순 (1계정 1명, 비고란에 아이 이름·성별·나이)",
       "signup_end": "2026-12-11"
+    },
+    {
+      "id": "mslib-hajin-author-1212",
+      "category": "강의",
+      "title": "미사도서관 하이진 작가와의 만남 — 「4번 달걀의 비밀」로 만나는 생명과 동물 이야기 (초등 1~3학년 20명)",
+      "label": "하이진 작가 만남",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "time": "12.12(토) 10:30~12:00 · 낭독극·춤·퀴즈",
+      "place": "미사도서관 1층 문화교실 · 문의 031-790-6864",
+      "link": "https://www.hanamlib.go.kr/mslib/selectWebEdcLctreView.do?key=689&edcLctreNo=5190",
+      "issue": "미사도서관"
     },
     {
       "id": "hanam-trail-run-2026",
@@ -1281,6 +1376,18 @@
       "signup": "매월 선착순 · 전화 신청 031-790-6680"
     },
     {
+      "id": "mslib-kimaeran-1216",
+      "category": "강의",
+      "title": "미사도서관 김애란 작가 강연 '소설의 음계, 삶의 사계' (중학생 이상 120명)",
+      "label": "김애란 작가 강연",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "time": "12.16(수) 19:00~20:30",
+      "place": "미사도서관 4층 미사홀",
+      "link": "https://www.hanamlib.go.kr/mslib/selectWebEdcLctreView.do?key=689&edcLctreNo=5192",
+      "issue": "미사도서관"
+    },
+    {
       "id": "myeongsa-lecture-1217",
       "category": "강의",
       "title": "2026 하남명사특강 — 김상욱 'AI시대 하남人, 무엇을 준비해야할까?'",
@@ -1293,14 +1400,26 @@
       "issue": "하남시 홈페이지·하남스토리"
     },
     {
+      "id": "goods-popup-shinsegae",
+      "category": "행사",
+      "title": "하남이·방울이 굿즈 팝업 (신세계백화점 하남점)",
+      "label": "굿즈 팝업 신세계",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "time": "13:00~18:00",
+      "place": "신세계백화점 하남점 · 인형키링·아크릴키링·볼펜·그립톡 · 일정·장소 변동 가능 · 문의 031-5182-1149",
+      "link": "https://blog.naver.com/hanam_story/224489608123",
+      "issue": "87호"
+    },
+    {
       "id": "yearend-concert",
       "category": "공연.전시",
-      "title": "2026 송년음악회 Ⅱ '가장 완벽한 엔딩'",
+      "title": "2026 송년음악회 vol.2 〈가장 완벽한 엔딩〉",
       "label": "송년음악회",
       "start": "2026-12-26",
       "end": "2026-12-26",
-      "time": "17:00",
-      "place": "하남문화예술회관 대극장(검단홀)",
+      "time": "12.26(토) 17:00 (110분) · R석 8만원·S석 7만원·A석 5만원 · 초등학생 이상",
+      "place": "하남문화예술회관 대극장(검단홀) · 예매 NOL 티켓 · 문의 031-790-7979",
       "link": "https://www.hnart.or.kr/artcenter/showView.do?key=183&programId=artcenter&shNo=3491&cal=1",
       "issue": "74·75호"
     }
