@@ -849,6 +849,18 @@
       "issue": "하남시 홈페이지·하남스토리"
     },
     {
+      "id": "joseon-letters-opera",
+      "category": "공연.전시",
+      "title": "창작오페라 〈조선의글자〉",
+      "label": "조선의글자",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "time": "12.17(목) 19:30~20:30",
+      "place": "하남문화예술회관 아랑홀 · 주최 아띠클래식",
+      "link": "https://www.hanam.go.kr/www/selectClturEventWebView.do?pageUnit=6&pageIndex=1&searchCnd=all&key=12376&clturEventNo=153",
+      "issue": "하남시 홈페이지"
+    },
+    {
       "id": "gachon-heart-running-lecture",
       "category": "강의",
       "title": "대학연계 특강(가천의대) '내 심장을 지키는 가장 과학적인 달리기' (가천대 길병원 심장혈관흉부외과 교수, 2회)",
@@ -863,6 +875,18 @@
       "place": "하남시 평생학습관 2층 강당",
       "link": "https://hanam.gseek.kr/user/homepage/notice/view?seq=1922",
       "issue": "평생학습포털"
+    },
+    {
+      "id": "holt-winter-special-signup",
+      "category": "접수일정",
+      "title": "하남시종합사회복지관 2027년 겨울방학특강 접수 (초등 1~6학년, 선착순 · 프로그램별 정원)",
+      "label": "복지관 방학특강 접수",
+      "start": "2026-12-17",
+      "end": "2026-12-30",
+      "time": "12.17(목) ~ 12.30(수) · 1층 안내데스크 방문 접수 선착순 · 전화 접수 불가",
+      "place": "하남시종합사회복지관 1층 안내데스크 · 문의 031-790-2932",
+      "link": "https://holthanam.or.kr/front/e-book-pages/ebook2?ebook_id=95",
+      "issue": "하남시종합사회복지관"
     },
     {
       "id": "youth-party-2026",
@@ -901,6 +925,30 @@
       "issue": "하남시 홈페이지"
     },
     {
+      "id": "hanam-goni-festival-14",
+      "category": "행사",
+      "title": "제14회 하남 고니축제 (환경·평화·공존, 새들의 정원 당정섬)",
+      "label": "고니축제",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "12.19(토) 11:00~15:00 · 고니탐조·고니모이 만들기 체험, 환경·생태·문화체험, 어린이 고니 환경그림 전시, 환경콘서트",
+      "place": "하남유니온타워 로비(실내) · 당정섬 탐조대 연계 · 주차 가능 · 문의 하남민예총",
+      "link": "https://www.hanam.go.kr/sosik/selectClturEventWebView.do?key=10059&clturEventNo=154",
+      "issue": "하남시 문화행사"
+    },
+    {
+      "id": "hanam-gony-festival-14",
+      "category": "행사",
+      "title": "제14회 하남 고니축제",
+      "label": "고니축제",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "12.19(토) 11:00~15:00",
+      "place": "하남유니온타워 로비 · 주최 하남민예총",
+      "link": "https://www.hanam.go.kr/www/selectClturEventWebView.do?pageUnit=6&pageIndex=1&searchCnd=all&key=12376&clturEventNo=154",
+      "issue": "하남시 홈페이지"
+    },
+    {
       "id": "silib-moon-jihyuk-talk",
       "category": "강의",
       "title": "신장도서관 '문지혁 작가와의 만남: 삶이 이야기가 될 때' (성인)",
@@ -911,6 +959,54 @@
       "place": "신장도서관 지하 강당",
       "link": "https://www.hanamlib.go.kr/silib/selectWebEdcLctreView.do?key=163&edcLctreNo=5186",
       "issue": "90호"
+    },
+    {
+      "id": "holt-winter-term-old-signup",
+      "category": "접수일정",
+      "title": "하남시종합사회복지관 겨울학기 교육문화 프로그램 기존회원 접수 (온라인)",
+      "label": "복지관 기존회원 접수",
+      "start": "2026-12-21",
+      "end": "2026-12-23",
+      "time": "12.21(월) ~ 12.23(수) · 복지관 홈페이지 온라인 접수 (감면 대상자는 방문 접수)",
+      "place": "하남시종합사회복지관 · 문의 031-790-2932 / 031-790-2900",
+      "link": "https://holthanam.or.kr/front/e-book-pages/ebook2?ebook_id=93",
+      "issue": "하남시종합사회복지관"
+    },
+    {
+      "id": "hanam-health-kids-exercise-signup",
+      "category": "접수일정",
+      "title": "겨울방학 활력충전 어린이 운동교실 접수 (선착순)",
+      "label": "운동교실 접수",
+      "start": "2026-12-21",
+      "end": "2026-12-31",
+      "time": "12.21(월) 09:00 ~ 12.31(목) 18:00 · 선착순",
+      "place": "안내문 QR코드 접속 후 신청서 작성·제출 · 문의 031-790-6377",
+      "link": "https://www.hanam.go.kr/health/selectBbsNttView.do?key=915&bbsNo=109&nttNo=504969",
+      "issue": "하남시보건소"
+    },
+    {
+      "id": "kids-winter-exercise-signup",
+      "category": "접수일정",
+      "title": "겨울방학 활력충전 어린이 운동교실 대상자 모집 (초등 2~6학년 30명)",
+      "label": "어린이 운동교실 접수",
+      "start": "2026-12-21",
+      "end": "2026-12-31",
+      "time": "12.21(월) 09:00 ~ 12.31(목) 18:00 · 선착순",
+      "place": "온라인 신청서(QR·링크) · 하남시보건소",
+      "link": "https://www.hanam.go.kr/health/selectBbsNttView.do?key=915&bbsNo=109&nttNo=504969",
+      "issue": "하남시보건소"
+    },
+    {
+      "id": "engkids-library-reserve-1222",
+      "category": "접수일정",
+      "title": "하남시어린이영어도서관 개관일(12.29) 방문 사전예약 시작",
+      "label": "영어도서관 예약 시작",
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "time": "12.22(화) 10:00 시작 · 이용일 7일 전 10시부터 예약 · www.hanamlib.go.kr/englib",
+      "place": "하남시어린이영어도서관 홈페이지",
+      "link": "https://www.hanam.go.kr/www/selectBbsNttView.do?key=10221&bbsNo=1164&nttNo=505012&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&selectPageUnit=",
+      "issue": "하남시 보도자료"
     },
     {
       "id": "yearend-concert",
@@ -925,25 +1021,236 @@
       "issue": "74·75호"
     },
     {
-      "id": "gamil-circuit-exercise-2027q1",
+      "id": "holt-winter-term-new-signup",
+      "category": "접수일정",
+      "title": "하남시종합사회복지관 겨울학기 교육문화 프로그램 신규회원 접수 (방문)",
+      "label": "복지관 신규회원 접수",
+      "start": "2026-12-28",
+      "end": "2026-12-31",
+      "time": "12.28(월) ~ 12.31(목) · 신규회원·감면 대상자는 방문 접수만 가능",
+      "place": "하남시종합사회복지관 · 문의 031-790-2932 / 031-790-2900",
+      "link": "https://holthanam.or.kr/front/e-book-pages/ebook2?ebook_id=93",
+      "issue": "하남시종합사회복지관"
+    },
+    {
+      "id": "engkids-library-open-1229",
+      "category": "행사",
+      "title": "하남시어린이영어도서관 개관 (미사강변남로 65, 방문 사전예약제 2월 말까지)",
+      "label": "어린이영어도서관 개관",
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "time": "12.29(화) 개관 · 하루 3회·회차당 230명 사전예약 · 현장 대기 입장 병행",
+      "place": "하남시어린이영어도서관 (미사강변남로 65, 망월동)",
+      "link": "https://www.hanam.go.kr/www/selectBbsNttView.do?key=10221&bbsNo=1164&nttNo=505012&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&selectPageUnit=",
+      "issue": "하남시 보도자료"
+    },
+    {
+      "id": "holt-winter-special-class",
       "category": "교육",
-      "title": "감일건강생활지원센터 '1-3월 순환 운동 프로그램' (순환운동 기구 근기능 강화, 그룹별 8명)",
-      "label": "감일 순환운동",
-      "start": "2027-01-11",
-      "end": "2027-03-31",
+      "title": "하남시종합사회복지관 2027년 겨울방학특강 (동화책 만들기·시네마 글쓰기 캠프·드로잉·요리·주산암산·AI 미디어 제작·체스·바둑, 초등 1~6학년)",
+      "label": "복지관 겨울방학특강",
+      "start": "2027-01-04",
+      "end": "2027-02-26",
       "weekdays": [
         "월",
         "화",
         "수",
-        "목",
-        "금"
+        "목"
       ],
-      "time": "월·수·금(주 3회) 또는 화·목(주 2회) · 그룹별 10:00~16:00 중 50분",
-      "place": "감일건강생활지원센터 (감일공공복합청사 2층)",
-      "link": "https://www.hanam.go.kr/health/selectBbsNttView.do?key=915&bbsNo=109&nttNo=504580",
+      "time": "프로그램별 요일·시간 상이 (월·화·수·목) · 수강료 3만~12만 원 + 재료비(교재비) 별도",
+      "place": "하남시종합사회복지관 · 문의 031-790-2932",
+      "link": "https://holthanam.or.kr/front/e-book-pages/ebook2?ebook_id=95",
+      "issue": "하남시종합사회복지관",
+      "signup": "12.17(목)~12.30(수) 1층 안내데스크 방문 접수 (선착순)",
+      "signup_end": "2026-12-30"
+    },
+    {
+      "id": "wilib-jan-winter-reading-23",
+      "category": "교육",
+      "title": "위례도서관 2027 겨울 독서교실 '북(Book)치고 보드게임하고! 에코(Eco) 탐험대!' (예비초 2~3학년, 4회)",
+      "label": "겨울 독서교실(2~3학년)",
+      "start": "2027-01-06",
+      "end": "2027-01-27",
+      "dates": [
+        "2027-01-06",
+        "2027-01-13",
+        "2027-01-20",
+        "2027-01-27"
+      ],
+      "time": "매주 수 09:30~11:00 · 16명 · 재료비 10,000원",
+      "place": "위례도서관 3층 위례홀 · 문의 031-790-6036",
+      "link": "https://www.hanamlib.go.kr/wilib/selectBbsNttView.do?key=883&bbsNo=131&nttNo=90193&integrDeptCode=wilib",
+      "issue": "위례도서관",
+      "signup": "12.16(수) 10:00부터 위례도서관 홈페이지 접수"
+    },
+    {
+      "id": "wilib-jan-winter-reading-45",
+      "category": "교육",
+      "title": "위례도서관 2027 겨울 독서교실 '북(Book)치고 보드게임하고! 에코(Eco) 탐험대!' (예비초 4~5학년, 4회)",
+      "label": "겨울 독서교실(4~5학년)",
+      "start": "2027-01-08",
+      "end": "2027-01-29",
+      "dates": [
+        "2027-01-08",
+        "2027-01-15",
+        "2027-01-22",
+        "2027-01-29"
+      ],
+      "time": "매주 금 10:30~12:00 · 16명 · 재료비 10,000원",
+      "place": "위례도서관 3층 위례홀 · 문의 031-790-6036",
+      "link": "https://www.hanamlib.go.kr/wilib/selectBbsNttView.do?key=883&bbsNo=131&nttNo=90193&integrDeptCode=wilib",
+      "issue": "위례도서관",
+      "signup": "12.16(수) 10:00부터 위례도서관 홈페이지 접수"
+    },
+    {
+      "id": "wilib-jan-hanshin-ai-coding",
+      "category": "교육",
+      "title": "위례도서관 2027 한신대학교 디지털 새싹 'AI 과학코딩 — 호기심 많은 과학자의 바이브 여행' (예비초6~중학생, 2회)",
+      "label": "AI 과학코딩(한신대)",
+      "start": "2027-01-11",
+      "end": "2027-01-18",
+      "dates": [
+        "2027-01-11",
+        "2027-01-18"
+      ],
+      "time": "1.11(월)·1.18(월) 09:30~12:00 · 20명",
+      "place": "위례도서관 3층 위례홀 · 문의 031-790-6036",
+      "link": "https://www.hanamlib.go.kr/wilib/selectBbsNttView.do?key=883&bbsNo=131&nttNo=90193&integrDeptCode=wilib",
+      "issue": "위례도서관",
+      "signup": "12.16(수) 10:00부터 위례도서관 홈페이지 접수"
+    },
+    {
+      "id": "wilib-jan-inha-ai-data",
+      "category": "교육",
+      "title": "위례도서관 2027 인하대학교 디지털 새싹 'AI 데이터 분석관 — 센서 데이터로 발견하는 과학 법칙' (예비초5~6학년, 2회)",
+      "label": "AI 데이터 분석관(인하대)",
+      "start": "2027-01-12",
+      "end": "2027-01-19",
+      "dates": [
+        "2027-01-12",
+        "2027-01-19"
+      ],
+      "time": "1.12(화)·1.19(화) 09:30~12:00 · 20명",
+      "place": "위례도서관 3층 위례홀 · 문의 031-790-6036",
+      "link": "https://www.hanamlib.go.kr/wilib/selectBbsNttView.do?key=883&bbsNo=131&nttNo=90193&integrDeptCode=wilib",
+      "issue": "위례도서관",
+      "signup": "12.16(수) 10:00부터 위례도서관 홈페이지 접수"
+    },
+    {
+      "id": "hanam-health-kids-exercise",
+      "category": "교육",
+      "title": "겨울방학 활력충전 어린이 운동교실 (펀펀운동교실 초2~4 · 올바른자세 운동교실 초4~6, 8회)",
+      "label": "어린이 운동교실",
+      "start": "2027-01-12",
+      "end": "2027-02-04",
+      "weekdays": [
+        "화",
+        "목"
+      ],
+      "time": "화·목 · 펀펀 10:00~10:50(초2~4) · 올바른자세 11:00~11:50(초4~6) · 각 15명",
+      "place": "미사보건센터 2층 대강당 · 하남시 관내 초등학생 · 문의 031-790-6377",
+      "link": "https://www.hanam.go.kr/health/selectBbsNttView.do?key=915&bbsNo=109&nttNo=504969",
       "issue": "하남시보건소",
-      "signup": "12.7(월) 09:00~12.17(목) 23:30 QR·온라인 신청서 (감일·감북·위례 등 감일권역 성인, 추첨)",
-      "signup_end": "2026-12-17"
+      "signup": "12.21(월) 09:00 ~ 12.31(목) 18:00 선착순 · 안내문 QR코드 신청서 작성·제출",
+      "signup_end": "2026-12-31"
+    },
+    {
+      "id": "kids-winter-exercise-class",
+      "category": "교육",
+      "title": "겨울방학 활력충전 어린이 운동교실 (A반 펀펀 운동교실 10:00 / B반 올바른자세 운동교실 11:00, 총 8회)",
+      "label": "어린이 운동교실",
+      "start": "2027-01-12",
+      "end": "2027-02-04",
+      "weekdays": [
+        "화",
+        "목"
+      ],
+      "time": "매주 화·목 A반 10:00~10:50(2~4학년) · B반 11:00~11:50(4~6학년) · 각 15명",
+      "place": "미사보건센터 2층 대강당",
+      "link": "https://www.hanam.go.kr/health/selectBbsNttView.do?key=915&bbsNo=109&nttNo=504969",
+      "issue": "하남시보건소",
+      "signup": "12.21(월) 09:00~12.31(목) 18:00 선착순, 링크·QR 신청서 제출 (관내 초등 2~6학년)",
+      "signup_end": "2026-12-31"
+    },
+    {
+      "id": "dulib-winter-reading-brick",
+      "category": "교육",
+      "title": "덕풍도서관 겨울독서교실 '그림책 속 브릭 극장' (예비초 1~2학년, 4회)",
+      "label": "겨울독서교실(브릭)",
+      "start": "2027-01-18",
+      "end": "2027-01-21",
+      "dates": [
+        "2027-01-18",
+        "2027-01-19",
+        "2027-01-20",
+        "2027-01-21"
+      ],
+      "time": "1.18(월)~1.21(목) 10:00~11:30",
+      "place": "덕풍도서관 · 문의 031-790-5612",
+      "link": "https://www.hanamlib.go.kr/dulib/selectBbsNttView.do?key=235&bbsNo=42&nttNo=90192&integrDeptCode=dulib",
+      "issue": "덕풍도서관",
+      "signup": "12.21(월) 10:00부터 선착순 · 덕풍도서관 홈페이지",
+      "signup_end": "2026-12-31"
+    },
+    {
+      "id": "gamlib-winter-reading-korean",
+      "category": "교육",
+      "title": "감일도서관 2027 겨울독서교실 '국어가 필요해! 국어 잘하는 어린이 만들기' (예비초 4~5학년 15명, 4회)",
+      "label": "겨울독서교실(국어)",
+      "start": "2027-01-19",
+      "end": "2027-01-22",
+      "dates": [
+        "2027-01-19",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-22"
+      ],
+      "time": "1.19(화)~1.22(금) 10:00~11:30 · 재료비 없음",
+      "place": "감일도서관 3층 문화교실 · 문의 031-5182-1027",
+      "link": "https://www.hanamlib.go.kr/gamlib/selectBbsNttView.do?key=1517&bbsNo=230&nttNo=90191&integrDeptCode=gamlib",
+      "issue": "감일도서관",
+      "signup": "12.21(월) 10:00부터 선착순 · 감일도서관 홈페이지 > 독서문화행사 > 독서문화프로그램",
+      "signup_end": "2026-12-31"
+    },
+    {
+      "id": "dulib-winter-reading-ai",
+      "category": "교육",
+      "title": "덕풍도서관 겨울독서교실 '클래식과 AI로 만드는 움직이는 음악 동화' (예비초 3~5학년, 4회)",
+      "label": "겨울독서교실(AI동화)",
+      "start": "2027-01-25",
+      "end": "2027-01-28",
+      "dates": [
+        "2027-01-25",
+        "2027-01-26",
+        "2027-01-27",
+        "2027-01-28"
+      ],
+      "time": "1.25(월)~1.28(목) 10:00~11:30",
+      "place": "덕풍도서관 · 문의 031-790-5612",
+      "link": "https://www.hanamlib.go.kr/dulib/selectBbsNttView.do?key=235&bbsNo=42&nttNo=90192&integrDeptCode=dulib",
+      "issue": "덕풍도서관",
+      "signup": "12.21(월) 10:00부터 선착순 · 덕풍도서관 홈페이지",
+      "signup_end": "2026-12-31"
+    },
+    {
+      "id": "gamlib-winter-reading-picturebook",
+      "category": "교육",
+      "title": "감일도서관 2027 겨울독서교실 '문해력 UP고 가는 그림책 읽기' (예비초 2~3학년 15명, 4회)",
+      "label": "겨울독서교실(그림책)",
+      "start": "2027-01-26",
+      "end": "2027-01-29",
+      "dates": [
+        "2027-01-26",
+        "2027-01-27",
+        "2027-01-28",
+        "2027-01-29"
+      ],
+      "time": "1.26(화)~1.29(금) 13:30~15:00 · 재료비 6,000원",
+      "place": "감일도서관 3층 문화교실 · 문의 031-5182-1027",
+      "link": "https://www.hanamlib.go.kr/gamlib/selectBbsNttView.do?key=1517&bbsNo=230&nttNo=90191&integrDeptCode=gamlib",
+      "issue": "감일도서관",
+      "signup": "12.21(월) 10:00부터 선착순 · 감일도서관 홈페이지 > 독서문화행사 > 독서문화프로그램",
+      "signup_end": "2026-12-31"
     },
     {
       "id": "kbs-newyear-concert-2027",
